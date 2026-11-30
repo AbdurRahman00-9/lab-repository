@@ -1,4 +1,4 @@
-# Storage Estimator
+# Digital Storage Estimator
 
 ## Purpose
 This program calculates storage requirements and estimated upload time for files.
