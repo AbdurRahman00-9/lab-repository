@@ -33,6 +33,7 @@ transfer_minutes = transfer_seconds / 60
 # Optional challenge: storage needed for all backup copies
 total_backup_mb = total_mb * number_of_backup_copies
 total_backup_gb = total_backup_mb / 1024
+total_storage_with_backups_gb = total_gb + total_backup_gb
 
 # ---------- OUTPUT ----------
 print()
@@ -43,3 +44,5 @@ print("Ideal transfer time (seconds):", transfer_seconds)
 print("Ideal transfer time (minutes):", transfer_minutes)
 print("Storage for", number_of_backup_copies, "backup copies (MB):", total_backup_mb)
 print("Storage for", number_of_backup_copies, "backup copies (GB):", total_backup_gb)
+
+print("Total storage including original files and backups (GB):", total_storage_with_backups_gb)
